@@ -21,7 +21,7 @@ export default function App() {
             <div className="hero-overlay" />
             <div className="hero-content">
               <span className="hero-kicker"><Leaf size={16} /> GROW A HAPPIER HOME</span>
-              <h1>Paradise<br /><em>Nursery</em></h1>
+              <h1>Welcome to<br />Paradise <em>Nursery</em></h1>
               <p>Bring nature home. Discover beautiful houseplants that turn everyday spaces into your own little paradise.</p>
               <button className="hero-button" onClick={() => navigate('plants')}>Get Started <ArrowRight size={18} /></button>
               <div className="hero-note"><Sprout size={17} /> Find your perfect plant companion</div>
